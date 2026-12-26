@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: orm-lms
+  profiles:
+    default: dev
+  jpa:
+    open-in-view: false        # LAZY реально ломается вне транзакции
+    properties:
+      hibernate:
+        format_sql: true
+        default_batch_fetch_size: 20
